@@ -1,24 +1,98 @@
 @import "tailwindcss";
 
+/* Self-hosted cozy type — Sora display, Poppins body, Courier Prime metadata */
+@font-face {
+  font-family: "Sora";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/fonts/sora-400-800.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/poppins-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/poppins-500.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/poppins-600.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/poppins-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/courierprime-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/courierprime-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 @theme {
-  /* Swiss Industrial Print substrate */
-  --color-paper: #f4f4f0;
-  --color-paper-alt: #eae8e3;
-  --color-ink: #0a0a0a;
-  --color-accent: #e61919;
+  /* Cozy Vintage Anime — warm forest & paper substrate */
+  --color-forest: #1e2d1c;
+  --color-forest-deep: #161f14;
+  --color-moss: #283823;
+  --color-paper: #d8bd8d;
+  --color-paper-soft: #e3cfa6;
+  --color-cream: #f1e5c9;
+  --color-sand: #b9a98a;
+  --color-clay: #873e3b;
+  --color-clay-deep: #743430;
+  --color-mustard: #c7a451;
+  --color-olive: #4d4934;
 
-  /* Neo-brutalist flat fills (from reference palette) */
-  --color-mintgreen: #7fc8b4;
-  --color-salmon: #f5a47c;
-  --color-blush: #f5a0a8;
-  --color-skyblue: #a8d4e8;
-  --color-butter: #f5d64e;
-  --color-mint: #b5e3c6;
-  --color-teal: #2fc4c4;
+  /* Sora display + Poppins body + typewriter metadata */
+  --font-display: "Sora", "Poppins", system-ui, sans-serif;
+  --font-body: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Courier Prime", "Courier New", monospace;
 
-  --font-display: "Archivo Black", "Arial Black", sans-serif;
-  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
-  --font-mono: "JetBrains Mono", "Courier New", monospace;
+  /* Soft warm shadow for lifted paper panels */
+  --shadow-paper: 0 14px 30px rgb(13 18 10 / 0.35);
 }
 
 @layer base {
@@ -27,43 +101,49 @@
   }
 
   body {
-    background-color: var(--color-paper);
-    color: var(--color-ink);
+    background-color: var(--color-forest);
+    color: var(--color-cream);
     font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
   }
 
   ::selection {
-    background-color: var(--color-accent);
-    color: var(--color-paper);
+    background-color: var(--color-mustard);
+    color: var(--color-forest-deep);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-mustard);
+    outline-offset: 2px;
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
   }
 }
 
 @layer utilities {
-  /* Macro-typography: massive, tight, uppercase structural headers */
-  .type-macro {
+  /* Display type: expressive geometric headlines */
+  .type-display {
     font-family: var(--font-display);
-    text-transform: uppercase;
-    letter-spacing: -0.03em;
-    line-height: 0.9;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
   }
 
-  /* Micro-typography: small technical metadata, mechanical spacing */
+  /* Micro type: typewriter metadata labels */
   .type-micro {
     font-family: var(--font-mono);
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.12em;
     font-size: 0.6875rem;
   }
 
-  /* Registration crosshair placed at grid intersections */
-  .crosshair {
+  /* Quiet sparkle ornaments (decorative only) */
+  .sparkle {
     position: absolute;
     font-family: var(--font-mono);
-    font-weight: 700;
-    font-size: 0.875rem;
+    color: var(--color-mustard);
     line-height: 1;
-    color: var(--color-ink);
     user-select: none;
     pointer-events: none;
   }
@@ -74,8 +154,55 @@
     inset: 0;
     z-index: 50;
     pointer-events: none;
-    opacity: 0.045;
-    mix-blend-mode: multiply;
+    opacity: 0.35;
+    mix-blend-mode: overlay;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Gentle scroll-reveal, enabled only when JS is present */
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  .js .reveal.reveal-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Hero entrance */
+  .rise {
+    animation: rise-in 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .rise {
+    animation: none;
+  }
+
+  .js .reveal,
+  .js .reveal.reveal-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 }

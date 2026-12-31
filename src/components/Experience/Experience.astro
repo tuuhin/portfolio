@@ -25,38 +25,41 @@ const experience: ExperienceItem[] = [
 ---
 
 <section
-  class="border-b-2 border-ink bg-paper-alt px-5 py-14 md:px-10 lg:px-28"
+  class="reveal border-b border-olive/40 bg-moss px-5 py-16 md:px-10 lg:px-28"
   id="experience"
 >
   <div class="flex w-full flex-col items-center space-y-4">
-    <p class="type-micro font-bold">
-      <span class="text-accent">///</span> {"03 — SERVICE RECORD"}
+    <p class="type-micro font-bold text-mustard">
+      <span class="text-clay">✦</span> {"03 — SERVICE RECORD"}
     </p>
-    <h2 class="type-macro text-[clamp(2.5rem,10vw,3.75rem)] text-ink">{"Experience"}</h2>
+    <h2
+      class="type-display text-[clamp(2.25rem,6vw,3.5rem)] font-bold text-cream"
+    >
+      {"Experience"}
+    </h2>
   </div>
 
-  <div class="mt-10 grid gap-px border-2 border-ink bg-ink">
+  <div class="mx-auto mt-10 grid max-w-4xl gap-5">
     {
       experience.map((job) => (
-        <article class="grid gap-px bg-ink md:grid-cols-[240px_1fr]">
-          <header class="flex flex-row items-center justify-between gap-4 bg-butter p-5 text-ink md:flex-col md:items-start md:justify-start md:gap-2">
-            <p class="type-micro font-bold">
-              {job.period}
-            </p>
-            <p class="type-micro font-bold text-accent">
-              {job.location}
-            </p>
+        <article class="overflow-hidden rounded-2xl border border-olive/50 bg-paper shadow-paper">
+          <header class="flex flex-wrap items-center justify-between gap-3 bg-clay px-5 py-3.5">
+            <p class="type-micro font-bold text-cream">{job.period}</p>
+            <p class="type-micro font-bold text-cream/90">{job.location}</p>
           </header>
-          <div class="bg-paper p-5 md:p-6">
-            <h3 class="type-macro text-2xl text-ink md:text-3xl">{job.company}</h3>
-            <p class="mt-1 font-mono text-xs uppercase tracking-[0.08em] font-bold text-ink">
-              {job.role}
-            </p>
-            <ul class="mt-4 space-y-2 border-t border-ink pt-4">
+          <div class="p-5 md:p-7">
+            <h3 class="type-display text-2xl font-bold text-olive md:text-3xl">
+              {job.company}
+            </h3>
+            <p class="type-micro mt-1.5 font-bold text-olive">{job.role}</p>
+            <ul class="mt-4 space-y-2.5 border-t border-olive/30 pt-4">
               {job.points.map((point) => (
-                <li class="flex gap-3 text-sm leading-relaxed font-medium">
-                  <span class="mt-1 shrink-0 font-mono text-xs font-bold text-accent">
-                    {">>>"}
+                <li class="flex gap-3 text-base font-medium leading-relaxed text-olive">
+                  <span
+                    class="mt-0.5 shrink-0 font-mono text-sm font-bold text-clay"
+                    aria-hidden="true"
+                  >
+                    »
                   </span>
                   {point}
                 </li>

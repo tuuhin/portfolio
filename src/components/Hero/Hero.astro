@@ -5,50 +5,86 @@ import heroImage from "../../image/me.webp";
 ---
 
 <section
-  class="relative border-b-2 border-ink bg-mintgreen px-5 py-14 md:space-y-4 lg:px-28 lg:py-20"
+  class="relative overflow-hidden border-b border-olive/40 bg-forest px-5 py-16 lg:px-28 lg:py-24"
 >
-  <span class="crosshair left-3 top-3" aria-hidden="true">+</span>
-  <span class="crosshair right-3 top-3" aria-hidden="true">+</span>
+  <span class="sparkle left-4 top-5" aria-hidden="true">✦</span>
+  <span class="sparkle right-6 top-12 text-sm" aria-hidden="true">✦</span>
+  <span class="sparkle bottom-6 left-8 text-xs" aria-hidden="true">✦</span>
 
   <div
-    class="flex h-3/5 flex-col items-center lg:flex-row-reverse lg:justify-around"
+    class="flex flex-col items-center gap-12 lg:flex-row-reverse lg:items-center lg:justify-around"
   >
-    <div class="relative w-full md:w-2/5">
-      <span class="crosshair -left-3 -top-3" aria-hidden="true">+</span>
-      <span class="crosshair -bottom-3 -right-3" aria-hidden="true">+</span>
-      <Image
-        src={heroImage}
-        alt={"This is me, tuhin bhowmick"}
-        widths={[240, 540, 720, heroImage.width]}
-        sizes={`(max-width: 360px) 240px, (max-width: 720px) 540px, (max-width: 1600px) 720px, ${heroImage.width}px`}
-        class={
-          "mx-auto w-72 max-w-full border-2 border-ink grayscale contrast-125 lg:w-2/3"
-        }
-        loading={"eager"}
-        decoding={"auto"}
-      />
+    <div class="relative w-72 max-w-full sm:w-80">
+      <div
+        class="relative rotate-[1.5deg] rounded-[4px] border border-olive/50 bg-paper p-2.5 pb-10 shadow-paper"
+      >
+        <Image
+          src={heroImage}
+          alt={"This is me, Tuhin Bhowmick"}
+          widths={[240, 540, 720, heroImage.width]}
+          sizes={`(max-width: 360px) 240px, (max-width: 720px) 540px, (max-width: 1600px) 720px, ${heroImage.width}px`}
+          class="w-full rounded-[2px] sepia-[0.25]"
+          loading={"eager"}
+          fetchpriority={"high"}
+          decoding={"auto"}
+        />
+        <p
+          class="type-micro absolute bottom-3 left-0 w-full text-center font-bold text-olive"
+          aria-hidden="true"
+        >
+          {"fig. 01 — the developer"}
+        </p>
+      </div>
+      <span
+        class="absolute -top-3 left-1/2 h-5 w-24 -translate-x-1/2 -rotate-3 bg-mustard/70"
+        aria-hidden="true"
+      >
+      </span>
     </div>
 
     <div
-      class="flex max-w-md flex-col items-center py-2 md:max-w-xl lg:items-start"
+      class="flex max-w-xl flex-col items-center text-center lg:items-start lg:text-left"
     >
-      <p class="type-micro font-bold">
-        {"[ ANDROID ]"} <span class="text-accent">///</span>
-        {"[ KOTLIN ]"} <span class="text-accent">///</span>
-        {"[ KMP ]"}
+      <p class="type-micro rise font-bold text-sand">
+        {"[ ANDROID ]"} <span class="text-mustard">///</span>
+        {"[ KOTLIN ]"} <span class="text-mustard">///</span> {"[ KMP ]"}
       </p>
-      <h1 class="type-macro mt-5 text-[clamp(3rem,9vw,7.5rem)] text-ink">
+      <h1
+        class="type-display rise mt-5 text-[clamp(2.75rem,7vw,5rem)] font-bold text-cream"
+        style="animation-delay: 0.08s"
+      >
         {HERO_TITLE}
       </h1>
       <p
-        class="mt-4 font-mono text-xs uppercase font-bold tracking-[0.08em] text-ink md:text-sm"
+        class="type-micro rise mt-4 font-bold text-cream"
+        style="animation-delay: 0.16s"
       >
-        <span class="text-accent">{">>>"}</span>
+        <span class="text-mustard">{">>"}</span>
         {" Android Developer — On-device AI / BLE / C-C++ Interop"}
       </p>
-      <p class="pt-4 text-center text-lg font-medium text-ink lg:text-left">
+      <p
+        class="rise mt-5 text-lg font-medium leading-relaxed text-sand"
+        style="animation-delay: 0.24s"
+      >
         {HERO_DESC}
       </p>
+      <div
+        class="rise mt-8 flex flex-wrap items-center justify-center gap-4 lg:justify-start"
+        style="animation-delay: 0.32s"
+      >
+        <a
+          class="type-micro inline-flex min-h-[44px] items-center justify-center rounded-xl border border-olive/70 bg-clay px-6 font-bold text-cream transition-colors hover:bg-clay-deep"
+          href="mailto:tuhinbhowmick2513@gmail.com?body=Hi,I found this website and .."
+        >
+          {"Say hello »"}
+        </a>
+        <a
+          class="type-micro inline-flex min-h-[44px] items-center justify-center rounded-xl border border-olive/70 bg-paper px-6 font-bold text-olive transition-colors hover:bg-paper-soft"
+          href="#projects"
+        >
+          {"See my work »"}
+        </a>
+      </div>
     </div>
   </div>
 </section>

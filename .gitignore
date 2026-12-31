@@ -3,7 +3,7 @@ dist/
 .output/
 
 # astro dev server state
-.astro/dev.json
+.astro/
 
 # dependencies
 node_modules/

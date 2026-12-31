@@ -1,17 +1,18 @@
 <script lang="ts">
   export let onClick: () => void;
+  export let expanded: boolean = false;
 </script>
 
 <button
   type="button"
-  class="inline-flex items-center justify-center border-2 border-ink bg-paper p-2 text-ink transition-colors hover:bg-ink hover:text-paper focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+  class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-olive/50 p-2 text-cream transition-colors hover:bg-moss"
   aria-controls="mobile-menu"
-  aria-expanded="false"
+  aria-expanded={expanded ? "true" : "false"}
   on:click={onClick}
 >
-  <span class="sr-only">Open main menu</span>
+  <span class="sr-only">{expanded ? "Close main menu" : "Open main menu"}</span>
   <svg
-    class="block h-6 w-6"
+    class={`h-6 w-6 ${expanded ? "hidden" : "block"}`}
     xmlns="http://www.w3.org/2000/svg"
     fill="none"
     viewBox="0 0 24 24"
@@ -26,7 +27,7 @@
     />
   </svg>
   <svg
-    class="hidden h-6 w-6"
+    class={`h-6 w-6 ${expanded ? "block" : "hidden"}`}
     xmlns="http://www.w3.org/2000/svg"
     fill="none"
     viewBox="0 0 24 24"

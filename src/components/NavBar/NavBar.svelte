@@ -9,11 +9,13 @@
   const onClick = (): boolean => (isFocused = !isFocused);
 </script>
 
-<nav class="border-b-2 border-ink bg-paper">
+<nav
+  class="sticky top-0 z-40 border-b border-olive/40 bg-forest/95 backdrop-blur-sm"
+>
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div class="flex h-16 items-center justify-between">
       <div class="-mr-2 flex md:hidden">
-        <NavButton {onClick} />
+        <NavButton {onClick} expanded={isFocused} />
       </div>
       <div class="flex items-center">
         <div class="hidden md:block">
@@ -22,7 +24,7 @@
       </div>
       <a
         href="https://drive.google.com/file/d/1iEhVHXh_XHFyelz6HjHDEactjuHS2P4Z/view?usp=drive_link"
-        class="type-micro border-2 border-ink bg-ink px-4 py-2 font-bold text-paper transition-colors hover:border-accent hover:bg-accent"
+        class="type-micro inline-flex min-h-[44px] items-center rounded-xl border border-olive/70 bg-clay px-5 font-bold text-cream transition-colors hover:bg-clay-deep"
         >{"Resume"}</a
       >
     </div>
