@@ -32,8 +32,8 @@
       href={item.uri}
       class={`type-micro inline-flex min-h-[44px] items-center px-3 font-bold transition-colors ${
         selected == item.name
-          ? "text-mustard"
-          : "text-cream/80 hover:bg-moss hover:text-mustard"}`}
+          ? "text-ink underline decoration-dress decoration-2 underline-offset-[6px]"
+          : "text-ink-soft hover:bg-sand-deep hover:text-ink"}`}
       on:click={() => onTap(item.name)}>{item.title}</a
     >
   {/each}

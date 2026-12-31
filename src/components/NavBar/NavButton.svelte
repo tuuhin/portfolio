@@ -5,7 +5,7 @@
 
 <button
   type="button"
-  class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-olive/50 p-2 text-cream transition-colors hover:bg-moss"
+  class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-ink/40 p-2 text-ink transition-colors hover:bg-sand-deep"
   aria-controls="mobile-menu"
   aria-expanded={expanded ? "true" : "false"}
   on:click={onClick}

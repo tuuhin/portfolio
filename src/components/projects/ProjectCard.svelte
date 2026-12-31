@@ -8,18 +8,19 @@
   export let image: string | undefined = undefined;
   export let projectURL: string;
   export let websiteURL: string | undefined = undefined;
+  export let index: number = 0;
 
   let langNames = languages.map((e) => KnownLanguage[e]);
 
-  const chipTints = ["bg-mustard/20", "bg-clay/10", "bg-paper-soft"];
+  const chipTints = ["bg-sky/30", "bg-dress/10", "bg-moss/20", "bg-card-soft"];
 </script>
 
 <article
-  class="group flex flex-col rounded-2xl border border-olive/50 bg-paper p-6 transition duration-300 hover:-translate-y-1 hover:shadow-paper"
+  class="group flex flex-col rounded-2xl border border-ink/25 bg-card p-6 transition duration-300 hover:-translate-y-1 hover:shadow-paper"
 >
   {#if typeof image == "string"}
     <img
-      class="mb-4 rounded-lg border border-olive/40"
+      class="mb-4 rounded-lg border border-ink/30"
       src={image}
       alt={`${title} preview`}
     />
@@ -27,7 +28,7 @@
 
   <div class="flex items-start justify-between gap-3">
     <h3
-      class="type-display text-2xl font-semibold text-olive transition-colors group-hover:text-clay"
+      class="type-display text-2xl font-semibold text-ink transition-colors group-hover:text-dress"
     >
       {title}
     </h3>
@@ -37,7 +38,7 @@
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`${title} source code`}
-        class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg text-olive transition-colors hover:text-clay"
+        class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg text-ink transition-colors hover:text-dress"
       >
         <svg
           width="24px"
@@ -57,7 +58,7 @@
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`${title} live website`}
-          class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg text-olive transition-colors hover:text-clay"
+          class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg text-ink transition-colors hover:text-dress"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -74,18 +75,25 @@
     </div>
   </div>
 
-  <p class="type-micro mt-1 font-bold text-olive">
-    {#each langNames as name, i}{i > 0 ? " / " : ""}{name}{/each}
+  <p class="type-micro mt-1 flex items-center gap-2 font-bold text-ink">
+    <span
+      class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-ink/40 bg-dress/15 text-[0.625rem]"
+    >
+      {String(index).padStart(2, "0")}
+    </span>
+    <span>
+      {#each langNames as name, i}{i > 0 ? " / " : ""}{name}{/each}
+    </span>
   </p>
 
-  <p class="mt-3 flex-grow font-medium leading-relaxed text-olive">
+  <p class="mt-3 flex-grow font-medium leading-relaxed text-ink-soft">
     {description}
   </p>
 
   <ul class="list-none pt-4 flex flex-wrap gap-2 mt-auto">
     {#each tags as tag, i}
       <li
-        class={`type-micro rounded-md border border-olive/50 px-2.5 py-1.5 font-bold text-olive transition-colors hover:bg-olive hover:text-paper ${chipTints[i % chipTints.length]}`}
+        class={`type-micro rounded-md border border-ink/40 px-2.5 py-1.5 font-bold text-ink transition-colors hover:bg-ink hover:text-card-soft ${chipTints[i % chipTints.length]}`}
       >
         {tag}
       </li>

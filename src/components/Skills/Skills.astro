@@ -35,23 +35,21 @@ const skillGroups: { label: string; skills: string[] }[] = [
   },
 ];
 
-const chipTints = ["bg-mustard/20", "bg-clay/10", "bg-paper-soft"];
+const chipTints = ["bg-sky/30", "bg-dress/10", "bg-moss/20", "bg-card-soft"];
 ---
 
 <section
-  class="reveal border-b border-olive/40 bg-forest px-5 py-16 md:px-10 lg:px-28"
+  class="reveal border-b border-ink/20 bg-sand px-5 py-16 md:px-10 lg:px-28"
   id="skills"
 >
   <div class="flex w-full flex-col items-center space-y-4">
-    <p class="type-micro font-bold text-mustard">
-      <span class="text-clay">✦</span> {"02 — CAPABILITIES"}
+    <p class="type-micro font-bold text-ink">
+      <span class="text-dress">✦</span> {"02 — CAPABILITIES"}
     </p>
-    <h2
-      class="type-display text-[clamp(2.25rem,6vw,3.5rem)] font-bold text-cream"
-    >
+    <h2 class="type-display text-[clamp(2.25rem,6vw,3.5rem)] font-bold text-ink">
       {"Skills"}
     </h2>
-    <p class="max-w-2xl text-center font-medium leading-relaxed text-sand">
+    <p class="max-w-2xl text-center font-medium leading-relaxed text-ink-soft">
       {
         "Specializing in Kotlin, Android development, Kotlin Multiplatform, and Compose Multiplatform — cross-platform applications, native integrations, and backend services."
       }
@@ -61,14 +59,14 @@ const chipTints = ["bg-mustard/20", "bg-clay/10", "bg-paper-soft"];
   <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
     {
       skillGroups.map((group) => (
-        <article class="rounded-2xl border border-olive/50 bg-paper p-5 transition duration-300 hover:-translate-y-1 hover:shadow-paper md:p-6">
-          <h3 class="type-display text-xl font-semibold text-olive">
+        <article class="rounded-2xl border border-ink/25 bg-card p-5 transition duration-300 hover:-translate-y-1 hover:shadow-paper md:p-6">
+          <h3 class="type-display text-xl font-semibold text-ink">
             {group.label}
           </h3>
           <ul class="mt-4 flex flex-wrap gap-2">
             {group.skills.map((skill, i) => (
               <li
-                class={`type-micro rounded-md border border-olive/50 px-2.5 py-1.5 font-bold text-olive transition-colors hover:bg-olive hover:text-paper ${chipTints[i % chipTints.length]}`}
+                class={`type-micro rounded-md border border-ink/40 px-2.5 py-1.5 font-bold text-ink transition-colors hover:bg-ink hover:text-card-soft ${chipTints[i % chipTints.length]}`}
               >
                 {skill}
               </li>
@@ -78,7 +76,7 @@ const chipTints = ["bg-mustard/20", "bg-clay/10", "bg-paper-soft"];
       ))
     }
   </div>
-  <p class="type-micro py-6 text-center text-sand">
+  <p class="type-micro py-6 text-center text-ink-soft">
     {
       " * Currently focusing on mobile development, thus mobile technologies are more brushed"
     }
