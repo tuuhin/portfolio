@@ -57,6 +57,21 @@ export const projectData: ProjectInfo[] = [
     projectURL: "https://github.com/tuuhin/BluePad",
   },
   {
+    title: "QRForge",
+    description:
+      "A modern Android app for generating, customizing, and scanning QR codes with a clean Jetpack Compose UI. Create QR codes for Wi-Fi, SMS, links, and more, customize them in a built-in editor, scan codes with Google ML Kit, and share or save them — available on Google Play and GitHub.",
+    tags: [
+      "Android",
+      "Jetpack Compose",
+      "Material 3",
+      "Google ML Kit",
+      "QR Codes",
+    ],
+    languages: [KnownLanguage.Kotlin],
+    projectURL: "https://github.com/tuuhin/QRForge",
+    websiteURL: "https://play.google.com/store/apps/details?id=com.sam.qrforge.play",
+  },
+  {
     title: "Bluetooth Android App",
     description:
       "This Bluetooth Android Terminal App facilitates interaction with Bluetooth and Bluetooth Low Energy (BLE) devices. The app provides a user-friendly interface to manage connections, interact with devices.",
