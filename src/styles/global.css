@@ -89,6 +89,17 @@
     U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
     U+2215, U+FEFF, U+FFFD;
 }
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/fraunces-400-900.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
 
 @theme {
   /* Vintage dress palette — sand paper, slate ink, dress red, sky, moss */
@@ -103,7 +114,8 @@
   --color-dress: #b83a3a;
   --color-dress-deep: #8f2b2b;
 
-  /* Sora display + Poppins body + typewriter metadata + handwriting */
+  /* Fraunces editorial serif + Sora display + Poppins body + typewriter + hand */
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
   --font-display: "Sora", "Poppins", system-ui, sans-serif;
   --font-body: "Poppins", "Segoe UI", system-ui, sans-serif;
   --font-mono: "Courier Prime", "Courier New", monospace;
@@ -141,7 +153,15 @@
 }
 
 @layer utilities {
-  /* Display type: expressive geometric headlines */
+  /* Editorial serif: Fraunces for hero name and section headings */
+  .type-serif {
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
+    line-height: 1.08;
+  }
+
+  /* Display type: expressive geometric headlines (card & small headings) */
   .type-display {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
