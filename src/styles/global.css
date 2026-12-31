@@ -286,15 +286,33 @@
     right: -11px;
   }
 
-  /* Global analog grain — unified physical media feel */
+  /* Decorative barcode mark — never presented as scannable data */
+  .barcode-decoration {
+    width: 72px;
+    height: 26px;
+    background: repeating-linear-gradient(
+      to right,
+      var(--color-ink) 0 2px,
+      transparent 2px 4px,
+      var(--color-ink) 4px 5px,
+      transparent 5px 8px
+    );
+  }
+
+  /* Global analog grain + halftone print screen — unified physical media feel */
   .noise-overlay {
     position: fixed;
     inset: 0;
     z-index: 50;
     pointer-events: none;
-    opacity: 0.06;
+    opacity: 0.08;
     mix-blend-mode: multiply;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-image:
+      radial-gradient(circle, rgb(70 83 94 / 0.9) 1px, transparent 1.4px),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:
+      5px 5px,
+      140px 140px;
   }
 
   /* Gentle scroll-reveal, enabled only when JS is present */
