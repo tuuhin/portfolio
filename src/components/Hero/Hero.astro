@@ -5,50 +5,116 @@ import heroImage from "../../image/me.webp";
 ---
 
 <section
-  class="relative border-b-2 border-ink bg-mintgreen px-5 py-14 md:space-y-4 lg:px-28 lg:py-20"
+  class="relative overflow-hidden border-b border-ink/20 bg-sand px-5 py-16 lg:px-28 lg:py-24"
 >
-  <span class="crosshair left-3 top-3" aria-hidden="true">+</span>
-  <span class="crosshair right-3 top-3" aria-hidden="true">+</span>
+  <!-- Irregular hand-drawn stars (decorative) -->
+  <svg
+    class="doodle-star doodle-star--lg right-[-2rem] top-8 w-28 text-sky lg:w-40"
+    viewBox="0 0 100 100"
+    aria-hidden="true"
+  >
+    <path
+      fill="currentColor"
+      d="M52 3 C57 26 62 34 88 40 C63 47 58 55 54 86 C47 57 40 50 12 44 C38 38 45 28 52 3 Z"
+    ></path>
+  </svg>
+  <svg
+    class="doodle-star bottom-14 left-[4%] w-9 text-dress lg:left-[2%]"
+    viewBox="0 0 100 100"
+    aria-hidden="true"
+  >
+    <path
+      fill="currentColor"
+      d="M50 5 C53 25 55 32 70 38 C56 44 53 48 50 70 C47 48 44 44 30 38 C45 32 47 25 50 5 Z"
+    ></path>
+  </svg>
 
   <div
-    class="flex h-3/5 flex-col items-center lg:flex-row-reverse lg:justify-around"
+    class="relative z-10 flex flex-col items-center gap-12 lg:flex-row-reverse lg:items-center lg:justify-around"
   >
-    <div class="relative w-full md:w-2/5">
-      <span class="crosshair -left-3 -top-3" aria-hidden="true">+</span>
-      <span class="crosshair -bottom-3 -right-3" aria-hidden="true">+</span>
-      <Image
-        src={heroImage}
-        alt={"This is me, tuhin bhowmick"}
-        widths={[240, 540, 720, heroImage.width]}
-        sizes={`(max-width: 360px) 240px, (max-width: 720px) 540px, (max-width: 1600px) 720px, ${heroImage.width}px`}
-        class={
-          "mx-auto w-72 max-w-full border-2 border-ink grayscale contrast-125 lg:w-2/3"
-        }
-        loading={"eager"}
-        decoding={"auto"}
-      />
-    </div>
-
-    <div
-      class="flex max-w-md flex-col items-center py-2 md:max-w-xl lg:items-start"
-    >
-      <p class="type-micro font-bold">
-        {"[ ANDROID ]"} <span class="text-accent">///</span>
-        {"[ KOTLIN ]"} <span class="text-accent">///</span>
-        {"[ KMP ]"}
-      </p>
-      <h1 class="type-macro mt-5 text-[clamp(3rem,9vw,7.5rem)] text-ink">
-        {HERO_TITLE}
-      </h1>
-      <p
-        class="mt-4 font-mono text-xs uppercase font-bold tracking-[0.08em] text-ink md:text-sm"
+    <!-- Polaroid portrait -->
+    <figure class="polaroid-frame relative w-72 max-w-full sm:w-80">
+      <div
+        class="relative rounded-[3px] bg-card-soft p-3 pb-12 shadow-[4px_7px_0_rgb(70_83_94/0.2)]"
       >
-        <span class="text-accent">{">>>"}</span>
-        {" Android Developer — On-device AI / BLE / C-C++ Interop"}
+        <Image
+          src={heroImage}
+          alt={"This is me, Tuhin Bhowmick"}
+          widths={[240, 540, 720, heroImage.width]}
+          sizes={`(max-width: 360px) 240px, (max-width: 720px) 540px, (max-width: 1600px) 720px, ${heroImage.width}px`}
+          class="w-full rounded-[2px] sepia-[0.2]"
+          loading={"eager"}
+          fetchpriority={"high"}
+          decoding={"auto"}
+        />
+        <figcaption
+          class="hand absolute bottom-2.5 left-0 w-full text-center text-lg text-ink-soft"
+          aria-hidden="true"
+        >
+          fig. 01 — the developer
+        </figcaption>
+      </div>
+      <svg
+        class="absolute -top-5 left-9 w-5 rotate-[8deg] text-ink/70"
+        viewBox="0 0 20 44"
+        aria-hidden="true"
+      >
+        <path
+          d="M5 6 v30 a5 5 0 0 0 10 0 V12 a3 3 0 0 0 -6 0 v26"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        ></path>
+      </svg>
+    </figure>
+
+    <!-- Lettering column -->
+    <div
+      class="flex max-w-xl flex-col items-center text-center lg:items-start lg:text-left"
+    >
+      <p class="type-micro rise font-bold text-ink-soft">
+        {"[ ANDROID ]"} <span class="text-dress">///</span>
+        {"[ KOTLIN ]"} <span class="text-dress">///</span> {"[ KMP ]"}
       </p>
-      <p class="pt-4 text-center text-lg font-medium text-ink lg:text-left">
+      <div class="rise mt-6" style="animation-delay: 0.08s">
+        <div class="cutout-panel graph-note rounded-[18px] px-7 py-6">
+          <h1
+            class="type-serif cutout-text text-[clamp(2.75rem,7.5vw,5.25rem)] font-black leading-[0.95] text-dress"
+          >
+            {HERO_TITLE.split(" ").map((word) => (
+              <span class="block">{word}</span>
+            ))}
+          </h1>
+          <p class="type-micro mt-3 font-bold text-ink">
+            <span class="text-dress">»</span>
+            {" Android Developer — On-device AI / BLE / C-C++ Interop"}
+          </p>
+        </div>
+      </div>
+      <p
+        class="rise mt-6 text-lg font-medium leading-relaxed text-ink-soft"
+        style="animation-delay: 0.16s"
+      >
         {HERO_DESC}
       </p>
+      <div
+        class="rise mt-8 flex flex-wrap items-center justify-center gap-4 lg:justify-start"
+        style="animation-delay: 0.24s"
+      >
+        <a
+          class="type-micro inline-flex min-h-[44px] items-center justify-center rounded-xl border border-ink/60 bg-dress px-6 font-bold text-card-soft transition-colors hover:bg-dress-deep"
+          href="mailto:tuhinbhowmick2513@gmail.com?body=Hi,I found this website and .."
+        >
+          {"Say hello »"}
+        </a>
+        <a
+          class="type-micro inline-flex min-h-[44px] items-center justify-center rounded-xl border border-ink/50 bg-card px-6 font-bold text-ink transition-colors hover:bg-card-soft"
+          href="#projects"
+        >
+          {"See my work »"}
+        </a>
+      </div>
     </div>
   </div>
 </section>

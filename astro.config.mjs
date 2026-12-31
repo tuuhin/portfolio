@@ -14,6 +14,9 @@ import sitemap from "@astrojs/sitemap";
 // https://astro.build/config
 export default defineConfig({
   site: "https://tuhinbhowmick.in",
+  build: {
+    inlineStylesheets: "always",
+  },
   integrations: [
     svelte(),
     partytown({

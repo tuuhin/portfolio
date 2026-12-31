@@ -4,30 +4,34 @@ import ProjectCard from "./ProjectCard.svelte";
 ---
 
 <section
-  class="h-fit max-h-min border-y-2 border-ink bg-skyblue px-5 py-14 md:px-10 lg:px-28"
+  class="reveal border-b border-ink/20 bg-sand px-5 py-16 md:px-10 lg:px-28"
   id="projects"
 >
   <div class="flex flex-col items-center justify-center">
-    <p class="type-micro font-bold">
-      <span class="text-accent">///</span> {"04 — INDEX OF WORK"}
+    <p class="type-micro font-bold text-ink">
+      <span class="text-dress">✦</span> {"04 — SELECTED WORK"}
     </p>
-    <p class="type-macro mt-2 text-[clamp(2.5rem,10vw,3.75rem)] text-ink">{"Projects"}</p>
+    <h2 class="type-serif mt-3 text-[clamp(2.25rem,6vw,3.5rem)] font-bold text-ink">
+      {"Projects"}
+    </h2>
 
-    <p class="max-w-3xl py-2 text-center font-medium tracking-normal">
+    <p class="max-w-2xl py-3 text-center font-medium leading-relaxed text-ink-soft">
       {
-        "These are some of the recent projects I have been deeply involved in, each reflecting my commitment to innovation and delivering impactful results."
+        "A hand-picked selection of recent projects I have been deeply involved in, each reflecting my commitment to innovation and delivering impactful results."
       }
     </p>
   </div>
-  <div class="grid grid-cols-1 gap-5 py-4 md:grid-cols-2 lg:grid-cols-3">
-    {projectData.filter((e) => e.pinned).map((e) => <ProjectCard {...e} />)}
+  <div class="grid grid-cols-1 gap-6 py-4 md:grid-cols-2 lg:grid-cols-3">
+    {projectData.map((e, i) => <ProjectCard {...e} index={i + 1} />)}
   </div>
   <div class="text-center">
     <a
-      class="type-micro inline-flex justify-center border-2 border-ink bg-teal px-10 py-3 font-bold text-ink transition-colors my-5 hover:bg-ink hover:text-paper"
-      href="/projects"
+      class="type-micro my-6 inline-flex min-h-[44px] items-center justify-center rounded-xl border border-ink/60 bg-dress px-10 font-bold text-card-soft transition-colors hover:bg-dress-deep"
+      href="https://github.com/tuuhin?tab=repositories"
+      target="_blank"
+      rel="noopener noreferrer"
     >
-      {"View More Projects >>>"}
+      {"Browse everything on GitHub »"}
     </a>
   </div>
 </section>

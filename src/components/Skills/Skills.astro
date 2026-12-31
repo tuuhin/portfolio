@@ -35,55 +35,50 @@ const skillGroups: { label: string; skills: string[] }[] = [
   },
 ];
 
-const chipPalette = [
-  "bg-salmon",
-  "bg-blush",
-  "bg-skyblue",
-  "bg-butter",
-  "bg-mint",
-  "bg-teal",
-];
+const chipTints = ["bg-sky/30", "bg-dress/10", "bg-moss/20", "bg-card-soft"];
 ---
 
 <section
-  class="border-b-2 border-ink bg-mint px-5 py-14 md:px-10 lg:px-28"
+  class="reveal border-b border-ink/20 bg-sand px-5 py-16 md:px-10 lg:px-28"
   id="skills"
 >
   <div class="flex w-full flex-col items-center space-y-4">
-    <p class="type-micro font-bold">
-      <span class="text-accent">///</span> {"02 — CAPABILITIES"}
+    <p class="type-micro font-bold text-ink">
+      <span class="text-dress">✦</span> {"02 — CAPABILITIES"}
     </p>
-    <h2 class="type-macro text-[clamp(2.5rem,10vw,3.75rem)] text-ink">{"Skills"}</h2>
-    <p class="max-w-4/5 text-center text-md font-medium">
+    <h2 class="type-serif text-[clamp(2.25rem,6vw,3.5rem)] font-bold text-ink">
+      {"Skills"}
+    </h2>
+    <p class="max-w-2xl text-center font-medium leading-relaxed text-ink-soft">
       {
         "Specializing in Kotlin, Android development, Kotlin Multiplatform, and Compose Multiplatform — cross-platform applications, native integrations, and backend services."
       }
     </p>
   </div>
 
-  <div class="mt-10 grid gap-px border-2 border-ink bg-ink">
+  <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
     {
       skillGroups.map((group) => (
-        <div class="grid gap-px bg-ink md:grid-cols-[240px_1fr]">
-          <header class="flex items-center bg-ink p-4 md:p-5">
-            <p class="type-micro font-bold text-paper">{group.label}</p>
-          </header>
-          <ul class="flex flex-wrap content-center gap-2 bg-paper p-4 md:p-5">
+        <article class="rounded-2xl border border-ink/25 bg-card p-5 transition duration-300 hover:-translate-y-1 hover:shadow-paper md:p-6">
+          <h3 class="type-display text-xl font-semibold text-ink">
+            {group.label}
+          </h3>
+          <ul class="mt-4 flex flex-wrap gap-2">
             {group.skills.map((skill, i) => (
               <li
-                class={`type-micro border border-ink px-2 py-1 font-bold text-ink transition-colors hover:bg-ink hover:text-paper ${chipPalette[i % chipPalette.length]}`}
+                class={`type-micro rounded-md border border-ink/40 px-2.5 py-1.5 font-bold text-ink transition-colors hover:bg-ink hover:text-card-soft ${chipTints[i % chipTints.length]}`}
               >
                 {skill}
               </li>
             ))}
           </ul>
-        </div>
+        </article>
       ))
     }
   </div>
-  <p class="type-micro py-4 text-center">
+  <p class="type-micro py-6 text-center text-ink-soft">
     {
-      " * Currently focusing on mobile development,thus mobile technologies are more brushed"
+      " * Currently focusing on mobile development, thus mobile technologies are more brushed"
     }
   </p>
 </section>

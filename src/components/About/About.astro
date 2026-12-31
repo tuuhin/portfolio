@@ -1,28 +1,65 @@
 <section
-  class="flex flex-col justify-around border-b-2 border-ink bg-salmon px-5 py-14 space-y-4 lg:flex-row lg:px-28"
+  class="border-b border-ink/20 bg-sand-deep px-5 py-16 lg:px-28"
   id="about"
 >
-  <div class="w-full space-y-5 py-2">
-    <p class="type-micro font-bold">
-      <span class="text-accent">///</span> {"01 — PROFILE"}
+  <div class="reveal mx-auto w-full max-w-4xl space-y-6 py-2">
+    <p class="type-micro font-bold text-ink">
+      <span class="text-dress">✦</span> {"01 — PROFILE"}
     </p>
-    <h2 class="type-macro text-[clamp(2.5rem,10vw,3.75rem)] text-ink">{"About"}</h2>
-    <div class="mt-2 max-w-3xl border-t border-ink pt-6">
-      <p class="text-lg font-medium leading-relaxed">
+    <h2 class="type-serif text-[clamp(2.25rem,6vw,3.5rem)] font-bold text-ink">
+      {"About"}
+    </h2>
+    <div class="postage relative rotate-[0.8deg] bg-card p-8 md:p-10">
+      <svg
+        class="pointer-events-none absolute -top-7 -right-4 w-24 rotate-12 text-ink/70 md:-right-6 md:w-28"
+        viewBox="0 0 120 120"
+        aria-hidden="true"
+      >
+        <circle
+          cx="60"
+          cy="60"
+          r="54"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+        />
+        <circle
+          cx="60"
+          cy="60"
+          r="40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-dasharray="4 5"
+        />
+        <text
+          x="60"
+          y="64"
+          text-anchor="middle"
+          font-family="'Courier Prime', 'Courier New', monospace"
+          font-size="11"
+          letter-spacing="2"
+          fill="currentColor"
+        >
+          SINCE 2021
+        </text>
+        <path d="M60 12 l3 5 -3 5 -3 -5 Z" fill="currentColor"></path>
+        <path d="M60 98 l3 5 -3 5 -3 -5 Z" fill="currentColor"></path>
+      </svg>
+      <p class="text-lg font-medium leading-relaxed text-ink">
         {
           "Software developer specializing in Kotlin, Android development, Kotlin Multiplatform, and Compose Multiplatform. I build cross-platform applications — offline-first data synchronization, native platform integrations, and audio processing — with hands-on C/C++ interoperability, Bluetooth Low Energy, and backend development using Ktor and Spring Boot."
         }
       </p>
-      <p class="mt-4 text-lg font-medium leading-relaxed">
+      <p class="mt-4 text-lg font-medium leading-relaxed text-ink">
         {
           "Passionate about on-device AI, open-source libraries, and building reliable, platform-aware applications. Currently an Associate Software Developer at Mobrio Studio, and a B.Tech Computer Science student at MAKAUT, West Bengal."
         }
       </p>
-      <p class="type-micro mt-6 font-bold">
-        {"[ ANDROID ]"} <span class="text-accent">///</span>
-        {"[ KMP ]"} <span class="text-accent">///</span>
-        {"[ BLE ]"} <span class="text-accent">///</span>
-        {"[ ON-DEVICE AI ]"}
+      <p class="type-micro mt-6 font-bold text-ink">
+        {"[ ANDROID ]"} <span class="text-dress">·</span> {"[ KMP ]"}
+        <span class="text-dress">·</span> {"[ BLE ]"}
+        <span class="text-dress">·</span> {"[ ON-DEVICE AI ]"}
       </p>
     </div>
   </div>

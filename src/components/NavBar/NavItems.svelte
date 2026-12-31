@@ -26,14 +26,14 @@
   const onTap = (item: NavItem): NavItem => (selected = item);
 </script>
 
-<div class={isflex ? "flex ml-10 items-baseline space-x-1" : ""}>
+<div class={isflex ? "flex ml-10 items-center space-x-1" : "flex flex-col"}>
   {#each navItemMap as item}
     <a
       href={item.uri}
-      class={`type-micro block px-3 py-2 font-bold transition-colors ${
+      class={`type-micro inline-flex min-h-[44px] items-center px-3 font-bold transition-colors ${
         selected == item.name
-          ? "bg-ink text-paper"
-          : "text-ink hover:bg-ink hover:text-paper"}`}
+          ? "text-ink underline decoration-dress decoration-2 underline-offset-[6px]"
+          : "text-ink-soft hover:bg-sand-deep hover:text-ink"}`}
       on:click={() => onTap(item.name)}>{item.title}</a
     >
   {/each}

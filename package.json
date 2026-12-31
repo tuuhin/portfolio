@@ -12,20 +12,20 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.0.3",
-    "@astrojs/partytown": "^2.1.8",
-    "@astrojs/sitemap": "^3.7.4",
-    "@astrojs/svelte": "^9.0.1",
-    "@astrojs/ts-plugin": "^1.10.12",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.8",
-    "astro-seo-schema": "^7.0.1",
-    "svelte": "^5.57.2",
-    "tailwindcss": "^4.3.3",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/partytown": "^2.1.9",
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/svelte": "^9.1.7",
+    "@astrojs/ts-plugin": "^1.11.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.5",
+    "astro-seo-schema": "^7.0.5",
+    "svelte": "^5.64.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1"
   }
 }
