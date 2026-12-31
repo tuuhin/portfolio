@@ -299,6 +299,16 @@
     );
   }
 
+  .barcode-decoration--light {
+    background: repeating-linear-gradient(
+      to right,
+      var(--color-card-soft) 0 2px,
+      transparent 2px 4px,
+      var(--color-card-soft) 4px 5px,
+      transparent 5px 8px
+    );
+  }
+
   /* Global analog grain + halftone print screen — unified physical media feel */
   .noise-overlay {
     position: fixed;

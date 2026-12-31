@@ -3,19 +3,19 @@ import BuildWith from "./BuildWith.astro";
 import Contacts from "./Contacts.astro";
 ---
 
-<footer class="border-t-2 border-ink/60 bg-card-soft py-12 pb-8">
+<footer class="border-t-2 border-ink/60 bg-dress py-12 pb-8 text-card-soft">
   <div class="text-center">
-    <p class="type-micro font-bold text-ink">
-      <span class="text-dress">✦</span> {"05 — TRANSMISSION"}
+    <p class="type-micro font-bold text-card-soft">
+      <span class="text-sand">✦</span> {"05 — TRANSMISSION"}
     </p>
-    <h3 class="type-display mt-3 text-3xl font-bold text-ink md:text-4xl">
+    <h3 class="type-display mt-3 text-3xl font-bold text-card-soft md:text-4xl">
       {"Interested in my work"}
     </h3>
-    <p class="hand py-3 text-2xl text-dress">
+    <p class="hand py-3 text-2xl text-card-soft">
       {"Have an app idea to discuss with me"}
     </p>
     <a
-      class="type-micro my-6 inline-flex min-h-[44px] items-center justify-center rounded-xl border border-ink/60 bg-dress px-10 font-bold text-card-soft transition-colors hover:bg-dress-deep"
+      class="type-micro my-6 inline-flex min-h-[44px] items-center justify-center rounded-xl border border-ink/60 bg-ink px-10 font-bold text-card-soft transition-colors hover:bg-ink-soft"
       href="mailto:tuhinbhowmick2513@gmail.com?body=Hi,I found this website and .."
     >
       {"Contact me »"}
@@ -23,30 +23,32 @@ import Contacts from "./Contacts.astro";
   </div>
 
   <div
-    class="mx-auto mt-8 grid max-w-5xl border-2 border-ink/50 sm:grid-cols-2 lg:grid-cols-4"
+    class="mx-auto mt-8 grid max-w-5xl border-2 border-card-soft/50 sm:grid-cols-2 lg:grid-cols-4"
     id="contacts"
   >
-    <div class="border-b border-ink/25 p-4 text-center sm:border-r lg:border-b-0">
-      <p class="type-micro font-bold text-ink">{"© Tuhin Bhowmick"}</p>
-      <p class="type-micro mt-1 text-ink-soft">{"West Bengal, India"}</p>
+    <div
+      class="border-b border-card-soft/30 p-4 text-center sm:border-r lg:border-b-0"
+    >
+      <p class="type-micro font-bold text-card-soft">{"© Tuhin Bhowmick"}</p>
+      <p class="type-micro mt-1 text-card-soft">{"West Bengal, India"}</p>
     </div>
 
     <div
-      class="border-b border-ink/25 p-4 text-center lg:border-b-0 lg:border-r"
+      class="border-b border-card-soft/30 p-4 text-center lg:border-b-0 lg:border-r"
     >
-      <p class="type-micro font-bold text-ink-soft">{"Elsewhere"}</p>
+      <p class="type-micro font-bold text-card-soft">{"Elsewhere"}</p>
       <Contacts />
     </div>
 
-    <div class="border-b border-ink/25 p-4 sm:border-b-0 sm:border-r">
+    <div class="border-b border-card-soft/30 p-4 sm:border-b-0 sm:border-r">
       <BuildWith />
     </div>
 
     <div class="p-4 text-center">
-      <p class="type-micro font-bold text-ink-soft">{"Issue No. 05"}</p>
-      <p class="type-micro mt-1 text-ink">{"Sand & Slate — 2027"}</p>
+      <p class="type-micro font-bold text-card-soft">{"Issue No. 05"}</p>
+      <p class="type-micro mt-1 text-card-soft">{"Sand & Slate — 2027"}</p>
       <span
-        class="barcode-decoration mx-auto mt-3 block"
+        class="barcode-decoration barcode-decoration--light mx-auto mt-3 block"
         aria-hidden="true"
       ></span>
     </div>
